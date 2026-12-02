@@ -2,12 +2,12 @@
 
 | Item | Value |
 |---|---|
-| Date | 2026-12-01 |
-| Generated | 2026-12-01 17:45 HKT |
+| Date | 2026-12-03 |
+| Generated | 2026-12-03 00:37 HKT |
 | Version | 4.8.3 |
 | Branch | `main` |
 | Latest tag | (no tag) |
-| Latest commit | 368af5d | handover-bot | 2026-11-30 02:29 | [handover] Daily report 2026-11-30 [skip ci] |
+| Latest commit | 4677236 | handover-bot | 2026-12-01 09:45 | [handover] Daily report 2026-12-01 [skip ci] |
 | Build | ✅ PASS (Errors: 0 / Warnings: 0) |
 | Activity (last 24 h) | 0 commits, 0 files, +0 / -0 lines |
 
@@ -90,7 +90,7 @@ Continue development of MEP Auto Routing (Revit add-in).
 Assume previous chat history is lost. Use this handover as the source of truth.
 
 Current version: 4.8.3
-Branch: main | Latest commit: 368af5d | handover-bot | 2026-11-30 02:29 | [handover] Daily report 2026-11-30 [skip ci]
+Branch: main | Latest commit: 4677236 | handover-bot | 2026-12-01 09:45 | [handover] Daily report 2026-12-01 [skip ci]
 Build status: success (Errors: 0, Warnings: 0)
 
 Environment:
